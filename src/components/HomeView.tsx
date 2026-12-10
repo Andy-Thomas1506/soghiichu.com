@@ -38,10 +38,10 @@ export const HomeView: React.FC<HomeViewProps> = ({
   });
 
   const activeNotes = notes.filter((n) => !n.isTrashed && !n.isArchived);
-  const favoriteNotes = activeNotes.filter((n) => n.isFavorite).slice(0, 3);
+  const favoriteNotes = activeNotes.filter((n) => n.isFavorite).slice(0, 48);
   const recentNotes = [...activeNotes]
     .sort((a, b) => b.updatedAt - a.updatedAt)
-    .slice(0, 6);
+    .slice(0, 60);
 
   const templates: NoteTemplate[] = [
     {
