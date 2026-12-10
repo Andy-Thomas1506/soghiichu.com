@@ -107,7 +107,7 @@ export const EditorToolbar: React.FC<EditorToolbarProps> = ({
       setZoomInput(String(zoom));
       return;
     }
-    const clamped = Math.min(300, Math.max(75, parsed));
+    const clamped = Math.min(300, Math.max(60, parsed));
     setZoomInput(String(clamped));
     onZoomChange(clamped);
   };
