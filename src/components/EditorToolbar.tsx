@@ -256,7 +256,7 @@ export const EditorToolbar: React.FC<EditorToolbarProps> = ({
             className={`inline-flex items-center h-7 px-1.5 rounded-md border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900/60 focus-within:border-[#7C5CE6] focus-within:ring-1 focus-within:ring-[#7C5CE6] ${
               disabled ? 'opacity-40 pointer-events-none' : ''
             }`}
-            title="Nhập mức thu phóng (75% – 300%)"
+            title="Nhập mức thu phóng (60% – 300%)"
           >
             <input
               type="text"
@@ -288,10 +288,10 @@ export const EditorToolbar: React.FC<EditorToolbarProps> = ({
           </div>
           <button
             type="button"
-            disabled={disabled || zoom <= 75}
-            onClick={() => onZoomChange(Math.max(75, zoom - 10))}
+            disabled={disabled || zoom <= 60}
+            onClick={() => onZoomChange(Math.max(60, zoom - 10))}
             className={btnBase(false)}
-            title="Thu nhỏ trang giấy (tối thiểu 75%)"
+            title="Thu nhỏ trang giấy (tối thiểu 60%)"
             aria-label="Thu nhỏ"
           >
             <Minus className="w-3.5 h-3.5" />
